@@ -1,46 +1,67 @@
 # mdfiles
 
-**Dotfiles for the AI era.** A Markdown-first home for the durable context you want to reuse across projects and AI agents.
+![mdfiles banner — Markdown context for people and AI agents](<https://ghrb.waren.build/render/banner?header=mdfiles&subheader=Markdown+context+for+people+and+AI+agents&bg=101E35-244872&color=F6FAFF&subheadercolor=C5DCFF&headerfont=IBM+Plex+Mono&subheaderfont=Inter&stats=false&support=false>)
 
-`mdfiles` is a convention and starter repository, not an app or a sync service. Keep it in version control, choose what belongs in it, and connect agents using the access methods you trust.
+`mdfiles` is a Markdown-first convention and starter repository for keeping durable context useful across projects and AI agents. It provides a modular place for preferences, knowledge, workflows, decisions, and curated memory without requiring a specific app or AI provider.
 
-## Start here
+[Getting started](docs/getting-started.md) · [Specification](docs/specification.md) · [Agent integration](docs/agent-integration.md)
 
-1. Create your own repository from this template. Keep it private if it contains personal, work, or otherwise sensitive context.
-2. Read [Getting started](docs/getting-started.md) and replace or remove the generic examples.
-3. Use [AGENTS.md](AGENTS.md) as the entry point for agents. Add only the local instructions your tools need.
-4. Read the [specification](docs/specification.md) when you want to understand the structure or extend it.
+## ✨ Features
 
-## What is included
+- **Modular knowledge base:** Keep profile, knowledge, workflows, standards, projects, decisions, and memory in focused folders with local indexes.
+- **Progressive context loading:** Use `AGENTS.md` to route an agent to only the notes relevant to a task.
+- **Agent skills:** Use the bundled `mdfiles` skill for everyday maintenance and `mdfiles-import` to bring accessible learnings and saved memory from an existing AI agent into the repository.
+- **Human-reviewed updates:** Preserve sources and uncertainty, avoid duplicates, update indexes, and keep sensitive information out of public examples.
+- **Markdown-first:** Read and edit the repository with ordinary tools; no runtime or vendor lock-in is required.
 
-| Area | Use it for |
-| --- | --- |
-| `profile/` | Stable preferences and collaboration context |
-| `knowledge/` | Durable domain knowledge and reference notes |
-| `workflows/` | Repeatable procedures |
-| `standards/` | Quality bars and conventions |
-| `skills/` | Agent capabilities and local skill references |
-| `tools/` | Tool setup and usage notes |
-| `projects/` | Active project context and links |
-| `decisions/` | Decisions with rationale and status |
-| `memory/` | Curated lessons worth retaining |
-| `archive/` | Superseded material retained for reference |
+## 🚀 Getting Started
 
-Each folder has an index. Load only the relevant files for the task; empty folders can be removed until needed.
+The official repository is being prepared. The GitHub **Use this template** flow will be available after the repository is public and its template setting is enabled.
 
-## Privacy first
+When it is available:
 
-This repository is generic and contains no personal profile. Treat your own copy as private by default when it may hold sensitive information. Never commit credentials, access tokens, private keys, confidential customer data, or information you do not have permission to store. See [Privacy guidance](docs/privacy.md).
+1. Choose **Use this template** on `wgtechlabs/mdfiles` and create a repository under an account you control.
+2. Choose visibility deliberately; use **Private** if you plan to add personal or work context.
+3. Open your copy, read `AGENTS.md`, and remove or adapt the generic examples.
+4. Give your agent an authorized way to read the repository, then install or expose the bundled skills using that agent's supported method.
+5. To bring over existing agent memory, provide access to its supported export or selected saved context and use `mdfiles-import`.
 
-## Guides
+An agent can import only memory that its platform exposes or that you provide. The repository does not connect to AI accounts automatically.
 
-- [Adoption and setup](docs/getting-started.md)
-- [Specification](docs/specification.md)
-- [Using mdfiles with agents](docs/agent-integration.md)
-- [Integration notes](docs/integrations/README.md)
-- [Examples](examples/README.md)
-- [Contributing](CONTRIBUTING.md)
+## 📖 Usage
 
-## License
+Ask an agent to load only the context needed for a task:
 
-The project license has not been selected yet. Choose a license before publishing the template for community reuse.
+```text
+Read AGENTS.md, then follow its routing to the notes relevant to this task.
+If I ask to import knowledge from an existing AI agent, use mdfiles-import to
+curate the accessible memories, preserve their sources, avoid duplicates, and
+update the relevant indexes. Ask about sensitive or materially uncertain items.
+```
+
+For example, a stable preference belongs in `profile/`, reusable subject knowledge in `knowledge/`, and an established lesson in `memory/`. The indexes explain what each area contains; the skills guide the agent through the work.
+
+## 📚 Documentation
+
+- [Getting started](docs/getting-started.md) — adopt and personalize the template.
+- [Specification](docs/specification.md) — directory roles and the knowledge lifecycle.
+- [Agent integration](docs/agent-integration.md) — connect agents and expose the bundled skills.
+- [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, and Cursor.
+- [Privacy guidance](docs/privacy.md) — handle personal and sensitive information.
+- [Examples](examples/README.md) — fictional note and workflow examples.
+
+## 🤝 Contributing
+
+Open an issue for substantial proposals, then send a focused pull request. Keep examples generic, update indexes and links, and follow the project's [contribution guidance](CONTRIBUTING.md).
+
+## 🐛 Issues & Support
+
+Report problems or propose changes in the [GitHub issue tracker](https://github.com/wgtechlabs/mdfiles/issues). Do not post private knowledge, credentials, or confidential project details in an issue.
+
+## 📄 License
+
+No license has been specified yet. Check with the maintainers before reusing or redistributing this project.
+
+## 👥 Authors & Contributors
+
+Maintained by [WG Technology Labs](https://github.com/wgtechlabs). See the [contributors](https://github.com/wgtechlabs/mdfiles/graphs/contributors).
