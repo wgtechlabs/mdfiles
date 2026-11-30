@@ -10,7 +10,7 @@
 
 - **Modular knowledge base:** Keep profile, knowledge, workflows, standards, projects, decisions, and memory in focused folders with local indexes.
 - **Progressive context loading:** Use `AGENTS.md` to route an agent to only the notes relevant to a task.
-- **Agent skills:** Use the bundled `mdfiles` skill for everyday maintenance and `mdfiles-import` to bring accessible learnings and saved memory from an existing AI agent into the repository.
+- **Agent skills:** Use the bundled [mdfiles skill](skills/mdfiles/SKILL.md) for everyday maintenance and [mdfiles-import skill](skills/mdfiles-import/SKILL.md) to bring accessible learnings and saved memory from an existing AI agent into the repository.
 - **Human-reviewed updates:** Preserve sources and uncertainty, avoid duplicates, update indexes, and keep sensitive information out of public examples.
 - **Markdown-first:** Read and edit the repository with ordinary tools; no runtime or vendor lock-in is required.
 
@@ -56,7 +56,7 @@ Open an issue for substantial proposals, then send a focused pull request. Keep 
 
 ## 🐛 Issues & Support
 
-Report problems or propose changes in the [GitHub issue tracker](https://github.com/wgtechlabs/mdfiles/issues). Do not post private knowledge, credentials, or confidential project details in an issue.
+The repository is currently private, so only collaborators can use the [GitHub issue tracker](https://github.com/wgtechlabs/mdfiles/issues). Do not post private knowledge, credentials, or confidential project details in an issue.
 
 ## 📄 License
 
