@@ -36,6 +36,7 @@ All directory names are recommendations. Keep local indexes in folders that cont
 | `standards/` | Quality expectations, conventions, and boundaries |
 | `skills/` | Agent capabilities, local skill descriptions, and links |
 | `tools/` | Tool setup and usage notes; never credentials |
+| `environment/` | Credential-free inventory of installed skills, plugins, and MCP servers for setup portability |
 | `projects/` | Project context, status, and links; avoid confidential details in public repos |
 | `decisions/` | Choices, rationale, date, status, and revisit conditions |
 | `memory/` | Curated lessons and durable observations with provenance |

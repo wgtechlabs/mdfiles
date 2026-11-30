@@ -19,6 +19,7 @@ This file is the routing map for an AI agent using this `mdfiles` repository. Fo
 | A repeatable process | [`workflows/README.md`](workflows/README.md) |
 | Quality bars or conventions | [`standards/README.md`](standards/README.md) |
 | Agent capabilities | [`skills/README.md`](skills/README.md) |
+| Installed skills, plugins, or MCP servers | [`environment/README.md`](environment/README.md) and [`skills/mdfiles-setup/SKILL.md`](skills/mdfiles-setup/SKILL.md) |
 | Tool configuration or usage | [`tools/README.md`](tools/README.md) |
 | A named project | [`projects/README.md`](projects/README.md) |
 | A prior decision | [`decisions/README.md`](decisions/README.md) |

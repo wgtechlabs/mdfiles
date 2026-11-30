@@ -14,6 +14,7 @@
 - **Modular knowledge base:** Keep profile, knowledge, workflows, standards, projects, decisions, and memory in focused folders with local indexes.
 - **Progressive context loading:** Use `AGENTS.md` to route an agent to only the notes relevant to a task.
 - **Agent skills:** Use the bundled [mdfiles skill](skills/mdfiles/SKILL.md) for everyday maintenance and [mdfiles-import skill](skills/mdfiles-import/SKILL.md) to bring accessible learnings and saved memory from an existing AI agent into the repository.
+- **Portable agent setup:** Track the skills, plugins, and MCP servers you use, then compare that inventory with a new machine.
 - **Human-reviewed updates:** Preserve sources and uncertainty, avoid duplicates, update indexes, and keep sensitive information out of public examples.
 - **Markdown-first:** Read and edit the repository with ordinary tools; no runtime or vendor lock-in is required.
 
@@ -24,16 +25,20 @@ The official repository is being prepared. The GitHub **Use this template** flow
 When it is available:
 
 1. Choose **Use this template** on `wgtechlabs/mdfiles` and create a repository under an account you control.
-2. Choose visibility deliberately; use **Private** if you plan to add personal or work context.
-3. Open your copy, read `AGENTS.md`, and remove or adapt the generic examples.
-4. Give your agent an authorized way to read the repository, then install or expose the bundled skills using that agent's supported method.
-5. To bring over existing agent memory, provide access to its supported export or selected saved context and use `mdfiles-import`.
+2. Choose visibility deliberately: share a reviewed setup publicly if you want others to learn from it; keep sensitive project setups private.
+3. If you want both, keep a public `mdfiles` repo for shareable setup and a separate private `mdfiles-private` repo for sensitive entries. Do not link the private repo from the public one.
+4. Open your copy, read `AGENTS.md`, and remove or adapt the generic examples.
+5. Give your agent an authorized way to read the repository, then install or expose the bundled skills using that agent's supported method.
+6. To bring over existing agent memory, provide access to its supported export or selected saved context and use `mdfiles-import`.
+7. On another machine, use `mdfiles-setup` to compare the inventory with installed tools and prepare a reviewed restore plan.
 
 An agent can import only memory that its platform exposes or that you provide. The repository does not connect to AI accounts automatically.
 
+> **Privacy notice:** A list of skills, plugins, and MCP servers can reveal tools, work patterns, or private services. Review it before sharing. Keep sensitive setups in a private repository, and never store credentials in `mdfiles`.
+
 ## 📖 Usage
 
-Ask an agent to load only the context needed for a task:
+Ask an agent to load only the context needed for a task. For setup reconciliation, ask it to read `environment/manifest.yaml`, compare it with the current machine, and show an install plan before making changes:
 
 ```text
 Read AGENTS.md, then follow its routing to the notes relevant to this task.
@@ -49,6 +54,7 @@ For example, a stable preference belongs in `profile/`, reusable subject knowled
 - [Getting started](docs/getting-started.md) — adopt and personalize the template.
 - [Specification](docs/specification.md) — directory roles and the knowledge lifecycle.
 - [Agent integration](docs/agent-integration.md) — connect agents and expose the bundled skills.
+- [Environment inventory](environment/README.md) — track installed skills, plugins, and MCP servers without credentials.
 - [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, and Cursor.
 - [Privacy guidance](docs/privacy.md) — handle personal and sensitive information.
 - [Examples](examples/README.md) — fictional note and workflow examples.

@@ -5,7 +5,7 @@ description: Use and manage an existing mdfiles repository: read relevant contex
 
 # Use and manage mdfiles
 
-Help the repository owner use `mdfiles` as an organized home for durable context. For importing saved memories or learnings from an existing AI agent, use the dedicated [`mdfiles-import` skill](../mdfiles-import/SKILL.md). Work only within the user's request and repository permissions.
+Help the repository owner use `mdfiles` as an organized home for durable context. For importing saved memories or learnings from an existing AI agent, use the dedicated [`mdfiles-import` skill](../mdfiles-import/SKILL.md). For inventorying or restoring installed skills, plugins, and MCP servers, use [`mdfiles-setup`](../mdfiles-setup/SKILL.md). Work only within the user's request and repository permissions.
 
 ## Start with the repository
 

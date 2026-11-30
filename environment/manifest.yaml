@@ -1,0 +1,7 @@
+schema_version: 1
+
+# Record only tools safe for this repository's visibility.
+# Never put credential values here; use the agent platform's secret manager.
+skills: []
+plugins: []
+mcp_servers: []

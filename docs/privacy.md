@@ -21,6 +21,12 @@ Use a dedicated secret manager for credentials. A private GitHub repository stil
 
 If sensitive data is committed, revoke or rotate exposed credentials immediately and follow the hosting provider's guidance for removing sensitive history. Do not rely on a later deletion alone.
 
+## Sharing your agent setup
+
+Sharing a reviewed setup can help others learn from your skills, plugins, MCP servers, and workflows. The inventory can also reveal work patterns, private services, or project context. Check every entry and source before making a repository public. Keep setups for sensitive projects private.
+
+If you want both openness and privacy, keep a public `mdfiles` repository for shareable entries and a separate private `mdfiles-private` repository for sensitive entries. Combine them only in a local setup you control; do not link private inventory from public files. Repository privacy does not replace a secret manager, and credentials must never be stored in either repository.
+
 ## In public contributions
 
 Use fictional names, sample domains, and invented values. Do not include personal examples merely because they appeared in the author's own setup. When in doubt, omit the detail or ask its owner for permission.
