@@ -22,7 +22,7 @@
 - `README.md` introduces the repository and links to guides.
 - `AGENTS.md` routes an agent through the repository and describes safe use. Tool-specific files such as `CLAUDE.md` may link to it rather than duplicate it.
 - `CONTRIBUTING.md` explains how to propose changes to the public convention.
-- `LICENSE` describes reuse terms for this starter. A user may choose a different license for their own repository.
+- Add a `LICENSE` file after the project chooses reuse terms for this starter. A user may choose a different license for their own repository.
 
 ## Directory model
 

@@ -1,7 +1,6 @@
 ---
 name: mdfiles-import
 description: Import a user's durable learnings, knowledge, preferences, and saved memory from an existing AI agent into their mdfiles repository. Use when migrating or exporting accessible agent memory to mdfiles.
-license: MIT
 ---
 
 # Import existing agent memory into mdfiles

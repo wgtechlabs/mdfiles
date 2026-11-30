@@ -1,7 +1,6 @@
 ---
 name: mdfiles
 description: Use and manage an existing mdfiles repository: read relevant context, capture durable learnings, organize notes, update indexes, and maintain knowledge. Use when working with or maintaining mdfiles.
-license: MIT
 ---
 
 # Use and manage mdfiles

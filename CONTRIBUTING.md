@@ -24,4 +24,4 @@ Thanks for helping improve `mdfiles`. Contributions should keep the convention u
 - Privacy-conscious and explicit about trust boundaries.
 - Simple enough for an individual to adapt and a team to review.
 
-By contributing, you agree that your contribution is provided under the terms of the repository's MIT license.
+The project license has not been selected yet. Ask the maintainers about contribution terms before submitting material that requires a reuse license.

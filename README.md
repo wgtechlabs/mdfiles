@@ -43,4 +43,4 @@ This repository is generic and contains no personal profile. Treat your own copy
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+The project license has not been selected yet. Choose a license before publishing the template for community reuse.
