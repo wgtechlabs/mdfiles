@@ -2,7 +2,7 @@
 
 An `mdfiles` repository stores context; it does not automatically connect to an agent. The owner must configure an approved access path, such as opening a local checkout, attaching selected files, or using an authorized repository connector.
 
-The template includes a portable [mdfiles skill](../skills/mdfiles/SKILL.md) that teaches a compatible agent how to route, organize, and export durable knowledge. A skill is an instruction bundle: install or expose it using the agent's supported skill mechanism, and separately configure repository access. If the agent does not support skills, provide the `SKILL.md` as task instructions.
+The template includes two portable skills: [mdfiles](../skills/mdfiles/SKILL.md) for everyday use and maintenance, and [mdfiles-import](../skills/mdfiles-import/SKILL.md) for migrating accessible learnings, knowledge, and saved memory from an existing AI agent. Install or expose them using the agent's supported skill mechanism, and separately configure repository access. If the agent does not support skills, provide the relevant `SKILL.md` as task instructions.
 
 ## Bootstrap instruction
 

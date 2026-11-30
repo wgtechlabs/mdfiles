@@ -15,7 +15,8 @@ If the template button is unavailable, download the source or create an empty re
 2. Remove sections and directories you do not need. Add directories later when a clear use appears.
 3. Rename example files to describe their topic and update the relevant index.
 4. Review visibility, collaborators, backups, and access before adding non-public context.
-5. Connect one agent using [Agent integration](agent-integration.md), then confirm that it can read only what you intended.
+5. Connect one agent using [Agent integration](agent-integration.md), install the `mdfiles` skill, and confirm it can read only what you intended.
+6. If you already have useful saved context in another AI agent, use the bundled [`mdfiles-import` skill](../skills/mdfiles-import/SKILL.md) to migrate only the accessible, approved material.
 
 ## A small first setup
 
