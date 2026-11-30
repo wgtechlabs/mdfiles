@@ -15,8 +15,9 @@ Use a dedicated secret manager for credentials. A private GitHub repository stil
 
 1. Review the exact diff and file names.
 2. Check repository visibility, collaborators, organization policies, and any connected agents.
-3. Remove information that is unnecessary, identifying, confidential, or outside the repository owner's permission.
-4. Remember that deleting a file from the latest version does not erase it from Git history or existing clones.
+3. Review commit author and committer metadata as well as file contents. If you do not want your email exposed, configure your hosting account's privacy-protecting commit address before creating commits; existing commits retain their recorded addresses.
+4. Remove information that is unnecessary, identifying, confidential, or outside the repository owner's permission.
+5. Remember that deleting a file from the latest version does not erase it from Git history or existing clones.
 
 If sensitive data is committed, revoke or rotate exposed credentials immediately and follow the hosting provider's guidance for removing sensitive history. Do not rely on a later deletion alone.
 
