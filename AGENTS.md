@@ -62,6 +62,7 @@ Use this format for commits and non-promotion pull request titles:
 <emoji> <type>: <lowercase description>
 <emoji> <type> (<scope>): <lowercase description>
 <emoji> <type>!: <lowercase description>
+<emoji> <type>! (<scope>): <lowercase description>
 ```
 
 Use the matching emoji and lowercase type: `📦 new`, `🔧 update`, `🗑️ remove`, `🔒 security`, `⚙️ setup`, `☕ chore`, `🧪 test`, `📖 docs`, or `🚀 release`. Write in present tense, omit a final period, and keep messages under 72 characters when practical.
