@@ -1,12 +1,9 @@
-name: Release template
+name: Template release
 
 on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: "Release version in vMAJOR.MINOR.PATCH form (for example, v1.0.0)"
-        required: true
-        type: string
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -16,32 +13,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  create-release:
-    name: Create template release
-    if: github.ref == 'refs/heads/main'
+  release:
+    name: Release template
     runs-on: ubuntu-latest
     steps:
-      - name: Validate version and create release
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ inputs.version }}
-        run: |
-          set -euo pipefail
+      - name: Check out full history
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
 
-          if [[ ! "$VERSION" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]; then
-            echo "::error::Use a stable version tag such as v1.0.0."
-            exit 1
-          fi
-
-          existing_tags="$(gh api --paginate --jq '.[].name' "repos/${GITHUB_REPOSITORY}/tags?per_page=100")"
-          if grep -Fxq -- "$VERSION" <<< "$existing_tags"; then
-            echo "::error::Tag $VERSION already exists."
-            exit 1
-          fi
-
-          gh release create "$VERSION" \
-            --repo "$GITHUB_REPOSITORY" \
-            --target main \
-            --generate-notes \
-            --title "$VERSION"
+      - name: Create release and update changelog
+        uses: wgtechlabs/release-build-flow-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          main-branch: main
+          version-prefix: v
+          initial-version: 0.1.0
+          changelog-path: ./CHANGELOG.md
+          changelog-enabled: true
+          commit-changelog: true
+          commit-convention: clean-commit
+          patch-keywords: fix,bugfix,security,perf,update,remove,docs
+          exclude-types: style,test,ci,build,release
+          create-release: true
+          sync-version-files: false
+          update-major-tag: false
+          fetch-depth: 0

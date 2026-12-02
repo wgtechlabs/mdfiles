@@ -1,22 +1,18 @@
 # Releasing template versions
 
-The template is versioned with Git tags in `vMAJOR.MINOR.PATCH` form. Git tags are the version source of truth; the repository has no separate `VERSION` file.
+Releases run automatically when changes reach `main`. The workflow uses [WG Tech Labs Release Build Flow](https://github.com/wgtechlabs/release-build-flow-action) to read Clean Commit messages, update `CHANGELOG.md`, create a version tag, and publish a GitHub Release.
 
-## Publish a release
+## Versioning
 
-1. Merge the reviewed change into `main`.
-2. Open **Actions → Release template → Run workflow** and select the `main` branch.
-3. Enter a new stable version such as `v1.0.0`.
-4. Review the run and the generated release notes.
+- **Major:** Breaking changes to the recommended structure or specification.
+- **Minor:** New capabilities or optional structure, usually committed as `📦 new:`, `feat:`, or `add:`.
+- **Patch:** Fixes, security updates, maintenance, removals, and documentation changes. This template treats `📖 docs:` as a patch because its Markdown content is the product.
+- **No release:** Style, test, CI, build, and release-only commits are excluded.
 
-The workflow validates the version, rejects an existing tag, creates the tag at the current `main` commit, and publishes a GitHub Release with generated notes. GitHub provides ZIP and tar.gz source archives for the tag. Because this is a Markdown template, there is no compiled binary build step.
+The first version starts at `v0.1.0`. Later versions are calculated from commits since the previous release tag. Add `!` or a recognized breaking-change marker for a major version.
 
-The workflow needs the repository's Actions token to have `contents: write`. Organization settings or tag rulesets may still restrict release creation.
+## Changelog and version files
 
-## Choose a version
+The action creates or updates the root `CHANGELOG.md` and commits that changelog change to `main`. Version tags are the source of truth; the workflow sets `sync-version-files: false`, so it does not update `package.json` or other manifest files. The template has no compiled binary build step.
 
-- **Major**: incompatible changes to the recommended structure or specification.
-- **Minor**: backward-compatible additions such as a new guide, skill, or optional directory.
-- **Patch**: corrections and clarifications that do not change the convention.
-
-Only run a release for a reviewed state on `main`. Do not reuse a published version tag.
+The workflow requires GitHub Actions to have `contents: write`. It checks out full history so the action can inspect commits since the previous tag.
