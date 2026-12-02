@@ -55,6 +55,7 @@ For example, a stable preference belongs in `profile/`, reusable subject knowled
 - [Specification](docs/specification.md) — directory roles and the knowledge lifecycle.
 - [Agent integration](docs/agent-integration.md) — connect agents and expose the bundled skills.
 - [Environment inventory](environment/README.md) — track installed skills, plugins, and MCP servers without credentials.
+- [Releasing](docs/releasing.md) — create versioned template releases.
 - [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, and Cursor.
 - [Privacy guidance](docs/privacy.md) — handle personal and sensitive information.
 - [Examples](examples/README.md) — fictional note and workflow examples.

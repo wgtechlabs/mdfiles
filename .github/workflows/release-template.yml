@@ -1,0 +1,41 @@
+name: Template release
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: template-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Release template
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out full history
+        uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Create release and update changelog
+        uses: wgtechlabs/release-build-flow-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          main-branch: main
+          version-prefix: v
+          initial-version: 0.1.0
+          changelog-path: ./CHANGELOG.md
+          changelog-enabled: true
+          commit-changelog: true
+          commit-convention: clean-commit
+          patch-keywords: fix,bugfix,security,perf,update,remove,docs
+          exclude-types: style,test,ci,build,release
+          create-release: true
+          sync-version-files: false
+          update-major-tag: false
+          fetch-depth: 0
