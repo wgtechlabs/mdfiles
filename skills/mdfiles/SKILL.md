@@ -30,6 +30,8 @@ Prefer durable items that will help in future work. Do not copy raw conversation
 
 Ask before retaining sensitive or identifying details, resolving meaningful ambiguity, or including information about another person. If the request is general, prepare a concise candidate list for review before writing.
 
+Treat finance, health, precise location, family or relationship details, and other information that could identify or harm someone as private. If an item may be sensitive, do not put it in a public `mdfiles` repository. Use an approved private destination and ask the owner; if none is accessible, hold the item out and ask. Never store credentials in either repository. Follow [`docs/privacy.md`](../../docs/privacy.md).
+
 ## Choose where each item belongs
 
 Use the existing indexes and prefer the closest existing canonical note:

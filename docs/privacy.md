@@ -5,11 +5,17 @@ An `mdfiles` repository may accumulate personal context over time. Decide who sh
 ## Avoid storing
 
 - Passwords, API keys, access tokens, private keys, recovery codes, or session cookies.
-- Payment details, government identifiers, authentication answers, or similarly sensitive records.
+- Payment card details, government identifiers, authentication answers, or similarly sensitive records.
 - Confidential customer, employer, client, or third-party information without explicit permission and an approved storage location.
 - Private conversations or personal details that are not necessary for the repository's purpose.
 
 Use a dedicated secret manager for credentials. A private GitHub repository still has collaborators, account, device, backup, and service-access risks; private does not mean risk-free.
+
+## Choose a public or private destination
+
+Keep finance records, health information, precise location details such as a home address, family or relationship details, and other information that could identify or harm someone in an approved private destination. Public `mdfiles` copies may contain reviewed engineering standards, public workflows, and open-source project context the owner is authorized to share.
+
+When sensitivity is unclear, do not put the item in a public repository. Use an approved private destination and ask the owner. If no approved private destination is accessible, hold the item out of the public diff and ask instead. Never claim that an item was moved when it was only held back. Public files must not identify or link to a private repository.
 
 ## Before committing
 
