@@ -70,7 +70,7 @@ The repository is currently private, so only collaborators can use the [GitHub i
 
 ## 📄 License
 
-No license has been specified yet. Check with the maintainers before reusing or redistributing this project.
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## 👥 Authors & Contributors
 
