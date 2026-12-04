@@ -1,6 +1,9 @@
 # mdfiles
 
-![mdfiles — Markdown context for people and AI agents](https://ghrb.waren.build/render/banner?header=mdfiles&subheader=Markdown+context+for+people+and+AI+agents&bg=101E35-244872&color=F6FAFF&subheadercolor=C5DCFF&headerfont=IBM+Plex+Mono&subheaderfont=Inter&stats=false&support=false)<!-- Created with GitHub Repo Banner: https://ghrb.waren.build -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://ghrb.waren.build/render/banner?header=%21%5Bicon+src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2Fwgtechlabs%2Fmdfiles%2Fead73019f3d0a60d75772c2365e06bcf18bb9ba9%2F.github%2Fassets%2Fmdfiles%2Ficon-light.png%22+w%3D%22100%25%22%5D+mdfiles&amp;subheader=Dotfiles+for+the+AI+era.&amp;bg=F3F4F6&amp;color=16181B&amp;subheadercolor=5C626B&amp;headerfont=IBM+Plex+Mono&amp;subheaderfont=Inter&amp;stats=false&amp;support=false" />
+  <img alt="mdfiles folder icon and wordmark — Dotfiles for the AI era." src="https://ghrb.waren.build/render/banner?header=%21%5Bicon+src%3D%22https%3A%2F%2Fraw.githubusercontent.com%2Fwgtechlabs%2Fmdfiles%2Fead73019f3d0a60d75772c2365e06bcf18bb9ba9%2F.github%2Fassets%2Fmdfiles%2Ficon-dark.png%22+w%3D%22100%25%22%5D+mdfiles&amp;subheader=Dotfiles+for+the+AI+era.&amp;bg=16181B&amp;color=FFFFFF&amp;subheadercolor=F3F4F6&amp;headerfont=IBM+Plex+Mono&amp;subheaderfont=Inter&amp;stats=false&amp;support=false" />
+</picture><!-- Created with GitHub Repo Banner: https://ghrb.waren.build -->
 
 `mdfiles` is a Markdown-first convention and starter repository for keeping durable context useful across projects and AI agents. It provides a modular place for preferences, knowledge, workflows, decisions, and curated memory without requiring a specific app or AI provider.
 
