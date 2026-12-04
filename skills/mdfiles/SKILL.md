@@ -46,6 +46,8 @@ Use the existing indexes and prefer the closest existing canonical note:
 | A choice and its rationale | `decisions/` |
 | Curated lessons from prior work | `memory/` |
 | Tool setup without secrets | `tools/` |
+| Agent purpose, persona, role, or lane | `agents/` (optional) |
+| Scheduled or event-driven routine | `automations/` (optional) |
 
 Use `skills/` for reusable agent capabilities, not as a general memory folder. Use `archive/` only when retaining superseded material has a clear purpose. Keep confidential project notes in an approved private location.
 

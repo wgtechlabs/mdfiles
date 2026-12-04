@@ -45,6 +45,8 @@ Use the destination's existing structure and indexes. Prefer updating an existin
 | Decisions and rationale | `decisions/` |
 | Curated lessons and durable memories | `memory/` |
 | Tool usage notes without credentials | `tools/` |
+| Agent purpose, persona, role, or lane | `agents/` (optional) |
+| Scheduled or event-driven routine | `automations/` (optional) |
 
 Use `skills/` only for reusable agent capabilities, not as a general memory dump. Keep project or personal information in a repository whose visibility and collaborators are appropriate.
 
