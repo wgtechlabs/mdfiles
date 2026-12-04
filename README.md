@@ -31,7 +31,7 @@ When it is available:
 
 An agent can import only memory that its platform exposes or that you provide. The repository does not connect to AI accounts automatically.
 
-> **Privacy notice:** A list of skills, plugins, and MCP servers can reveal tools, work patterns, or private services. Review it before sharing. Keep sensitive setups in a private repository, and never store credentials in `mdfiles`.
+> **Privacy notice:** A list of skills, plugins, MCP servers, and connectors can reveal tools, work patterns, or private services. Review it before sharing. Keep sensitive setups in a private repository, and never store credentials in `mdfiles`.
 
 ## 📖 Usage
 
