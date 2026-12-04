@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 
+## [0.1.3] - 2026-12-04
+
+### Changed
+
+- add branded icon and theme to README banner (#27)
+- mention connectors in privacy notice (#26)
+- address import review feedback (#25)
+- add optional Grok memory import guide (#22)
+- expand context and setup structure (#21)
+- clarify safe memory imports (#20)
+
 ## [0.1.2] - 2026-12-03
 
 ### Changed
