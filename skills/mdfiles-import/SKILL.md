@@ -7,6 +7,8 @@ description: Import a user's durable learnings, knowledge, preferences, and save
 
 Move durable, user-owned context from an existing AI agent into the user's `mdfiles` repository. This is a migration workflow: inspect what the user authorizes and what you can actually access, curate it, then place it in the right Markdown files.
 
+When the user provides an authorized Grok Bot memory export or access path, follow the optional [Grok Bot memory integration guide](../../docs/integrations/grok-bot.md). Its memory types and export details are owner-provided and environment-specific, not a public platform contract. The privacy, sanitization, skip, deduplication, dry-run, and approval rules below still apply.
+
 ## 1. Identify the source and destination
 
 1. Confirm which agent or memory source the user means and locate the intended `mdfiles` repository.
