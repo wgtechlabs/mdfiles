@@ -31,12 +31,14 @@ All directory names are recommendations. Keep local indexes in folders that cont
 | Directory | Intended content |
 | --- | --- |
 | `profile/` | Stable, user-approved preferences and collaboration context |
-| `knowledge/` | Durable subject matter notes and references |
+| `knowledge/` | Durable subject matter notes and references; optional subfolders may organize people, organizations, or places |
+| `agents/` (optional) | Agent purposes, personas, roles, and lanes |
 | `workflows/` | Repeatable procedures with clear inputs and outcomes |
+| `automations/` (optional) | Scheduled or event-driven routine descriptions, triggers, and delivery |
 | `standards/` | Quality expectations, conventions, and boundaries |
 | `skills/` | Agent capabilities, local skill descriptions, and links |
 | `tools/` | Tool setup and usage notes; never credentials |
-| `environment/` | Credential-free inventory of installed skills, plugins, and MCP servers for setup portability |
+| `environment/` | Credential-free inventory of skills, plugins, MCP servers, and connectors for setup portability |
 | `projects/` | Project context, status, and links; avoid confidential details in public repos |
 | `decisions/` | Choices, rationale, date, status, and revisit conditions |
 | `memory/` | Curated lessons and durable observations with provenance |

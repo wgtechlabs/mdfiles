@@ -2,7 +2,7 @@
 
 An `mdfiles` repository stores context; it does not automatically connect to an agent. The owner must configure an approved access path, such as opening a local checkout, attaching selected files, or using an authorized repository connector.
 
-The template includes three portable skills: [mdfiles](../skills/mdfiles/SKILL.md) for everyday use and maintenance, [mdfiles-import](../skills/mdfiles-import/SKILL.md) for migrating accessible learnings, knowledge, and saved memory from an existing AI agent, and [mdfiles-setup](../skills/mdfiles-setup/SKILL.md) for inventorying and restoring installed skills, plugins, and MCP servers. Install or expose them using the agent's supported skill mechanism, and separately configure repository access. If the agent does not support skills, provide the relevant `SKILL.md` as task instructions.
+The template includes three portable skills: [mdfiles](../skills/mdfiles/SKILL.md) for everyday use and maintenance, [mdfiles-import](../skills/mdfiles-import/SKILL.md) for migrating accessible learnings, knowledge, and saved memory from an existing AI agent, and [mdfiles-setup](../skills/mdfiles-setup/SKILL.md) for inventorying and restoring skills, plugins, MCP servers, and connectors. Install or expose them using the agent's supported skill mechanism, and separately configure repository access. If the agent does not support skills, provide the relevant `SKILL.md` as task instructions.
 
 ## Bootstrap instruction
 
@@ -34,9 +34,9 @@ Do not assume an agent can access a private repository just because you named it
 
 ## Restore your agent setup on another machine
 
-Keep a credential-free inventory in [`environment/manifest.yaml`](../environment/manifest.yaml). Record stable identifiers, source or marketplace, version where known, scope, compatible agent, and non-secret configuration requirements. Do not record credential values, tokens, private URLs, or personal data.
+Keep a credential-free inventory in [`environment/manifest.yaml`](../environment/manifest.yaml). Record stable identifiers, source or marketplace, version where known, scope, compatibility, compatible agents, and non-secret configuration requirements. Do not record credential values, tokens, private URLs, or personal data.
 
-When moving to another machine, use `mdfiles-setup` to inspect the manifest, compare it with the current installation, verify available sources, and present a plan. Install only after the user approves; enter credentials through the platform's secret store. If you combine public and private repositories locally, keep private repository names and entries out of public files and summaries intended for sharing.
+When moving to another machine, use `mdfiles-setup` to inspect the manifest, compare it with the current installation, verify available sources, and present a plan. Install or configure connectors only after the user approves; enter credentials through the platform's secret store. If you combine public and private repositories locally, keep private repository names and entries out of public files and summaries intended for sharing.
 
 ## Platform notes
 

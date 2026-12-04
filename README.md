@@ -8,10 +8,10 @@
 
 ## ✨ Features
 
-- **Modular knowledge base:** Keep profile, knowledge, workflows, standards, projects, decisions, and memory in focused folders with local indexes.
+- **Modular knowledge base:** Keep profile, knowledge, workflows, standards, projects, decisions, and memory in focused folders; optionally add agent and automation indexes.
 - **Progressive context loading:** Use `AGENTS.md` to route an agent to only the notes relevant to a task.
 - **Agent skills:** Use the bundled [mdfiles skill](skills/mdfiles/SKILL.md) for everyday maintenance and [mdfiles-import skill](skills/mdfiles-import/SKILL.md) to bring accessible learnings and saved memory from an existing AI agent into the repository.
-- **Portable agent setup:** Track the skills, plugins, and MCP servers you use, then compare that inventory with a new machine.
+- **Portable agent setup:** Track skills, plugins, MCP servers, and connectors, then compare that inventory with a new machine.
 - **Human-reviewed updates:** Preserve sources and uncertainty, avoid duplicates, update indexes, and keep sensitive information out of public examples.
 - **Markdown-first:** Read and edit the repository with ordinary tools; no runtime or vendor lock-in is required.
 
@@ -51,7 +51,7 @@ For example, a stable preference belongs in `profile/`, reusable subject knowled
 - [Getting started](docs/getting-started.md) — adopt and personalize the template.
 - [Specification](docs/specification.md) — directory roles and the knowledge lifecycle.
 - [Agent integration](docs/agent-integration.md) — connect agents and expose the bundled skills.
-- [Environment inventory](environment/README.md) — track installed skills, plugins, and MCP servers without credentials.
+- [Environment inventory](environment/README.md) — track skills, plugins, MCP servers, and connectors without credentials.
 - [Releasing](docs/releasing.md) — create versioned template releases.
 - [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, and Cursor.
 - [Privacy guidance](docs/privacy.md) — handle personal and sensitive information.
