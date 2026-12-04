@@ -60,3 +60,7 @@ If the user asks for an import but the content includes ambiguous or sensitive i
 ## 5. Report what was imported
 
 Summarize the source examined, destination files created or updated, the categories migrated, and any limits or excluded items. Do not repeat sensitive details in the summary. State clearly whether the migration was partial or complete based on the source actually available.
+
+## Optional source adapters
+
+Use a source-specific guide only when the user supplies an authorized export or access path. For a Grok Bot workspace, follow the optional [Grok Bot memory integration guide](../../docs/integrations/grok-bot.md). Its memory types and export details are owner-provided and environment-specific, not a public platform contract. The privacy, sanitization, skip, deduplication, dry-run, and approval rules in this skill still apply.
