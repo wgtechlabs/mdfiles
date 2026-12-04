@@ -24,4 +24,4 @@ Thanks for helping improve `mdfiles`. Contributions should keep the convention u
 - Privacy-conscious and explicit about trust boundaries.
 - Simple enough for an individual to adapt and a team to review.
 
-The project license has not been selected yet. Ask the maintainers about contribution terms before submitting material that requires a reuse license.
+The canonical project is licensed under the MIT License (see [LICENSE](LICENSE)). Before submitting third-party material, confirm its terms are compatible with MIT and identify its source.
