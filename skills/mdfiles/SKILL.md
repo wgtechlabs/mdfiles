@@ -5,7 +5,7 @@ description: Use and manage an existing mdfiles repository: read relevant contex
 
 # Use and manage mdfiles
 
-Help the repository owner use `mdfiles` as an organized home for durable context. For importing saved memories or learnings from an existing AI agent, use the dedicated [`mdfiles-import` skill](../mdfiles-import/SKILL.md). For inventorying or restoring installed skills, plugins, and MCP servers, use [`mdfiles-setup`](../mdfiles-setup/SKILL.md). Work only within the user's request and repository permissions.
+Help the repository owner use `mdfiles` as an organized home for durable context. For importing saved memories or learnings from an existing AI agent, use the dedicated [`mdfiles-import` skill](../mdfiles-import/SKILL.md). For inventorying or restoring installed skills, plugins, MCP servers, and connectors, use [`mdfiles-setup`](../mdfiles-setup/SKILL.md). Work only within the user's request and repository permissions.
 
 ## Start with the repository
 
@@ -30,6 +30,8 @@ Prefer durable items that will help in future work. Do not copy raw conversation
 
 Ask before retaining sensitive or identifying details, resolving meaningful ambiguity, or including information about another person. If the request is general, prepare a concise candidate list for review before writing.
 
+Treat finance, health, precise location, family or relationship details, and other information that could identify or harm someone as private. If an item may be sensitive, do not put it in a public `mdfiles` repository. Use an approved private destination and ask the owner; if none is accessible, hold the item out and ask. Never store credentials in either repository. Follow [`docs/privacy.md`](../../docs/privacy.md).
+
 ## Choose where each item belongs
 
 Use the existing indexes and prefer the closest existing canonical note:
@@ -44,6 +46,8 @@ Use the existing indexes and prefer the closest existing canonical note:
 | A choice and its rationale | `decisions/` |
 | Curated lessons from prior work | `memory/` |
 | Tool setup without secrets | `tools/` |
+| Agent purpose, persona, role, or lane | `agents/` (optional) |
+| Scheduled or event-driven routine | `automations/` (optional) |
 
 Use `skills/` for reusable agent capabilities, not as a general memory folder. Use `archive/` only when retaining superseded material has a clear purpose. Keep confidential project notes in an approved private location.
 
