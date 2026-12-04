@@ -53,7 +53,7 @@ For example, a stable preference belongs in `profile/`, reusable subject knowled
 - [Agent integration](docs/agent-integration.md) — connect agents and expose the bundled skills.
 - [Environment inventory](environment/README.md) — track skills, plugins, MCP servers, and connectors without credentials.
 - [Releasing](docs/releasing.md) — create versioned template releases.
-- [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, and Cursor.
+- [Integration guides](docs/integrations/README.md) — notes for Codex, ChatGPT, Claude, Cursor, and Grok Bot.
 - [Privacy guidance](docs/privacy.md) — handle personal and sensitive information.
 - [Examples](examples/README.md) — fictional note and workflow examples.
 

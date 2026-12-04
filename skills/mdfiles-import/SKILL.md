@@ -47,16 +47,24 @@ Use the destination's existing structure and indexes. Prefer updating an existin
 | Decisions and rationale | `decisions/` |
 | Curated lessons and durable memories | `memory/` |
 | Tool usage notes without credentials | `tools/` |
+| User-authored portable skills maintained by the owner | `skills/` |
+| Externally maintained or provider-specific skills | `environment/manifest.yaml` |
 | Agent purpose, persona, role, or lane | `agents/` (optional) |
 | Scheduled or event-driven routine | `automations/` (optional) |
 
-Use `skills/` only for reusable agent capabilities, not as a general memory dump. Keep project or personal information in a repository whose visibility and collaborators are appropriate.
+For skill candidates, use this split:
+
+- **User-authored portable skills:** copy or write the owner's skill into `skills/` and add an index entry.
+- **Referenced upstream skills:** record the official source and `referenced` compatibility in `environment/manifest.yaml`; do not copy the body.
+- **Provider-specific skills:** inventory Cursor-managed or plugin-provided skills that cannot be exported as portable Markdown with `provider-specific` compatibility. If a skill arrives through a plugin, record it once with `via: plugin`. Do not present these skills as portable copies.
+
+Keep project or personal information in a repository whose visibility and collaborators are appropriate.
 
 ## 4. Prepare and approve a dry run
 
 Before writing any imported content to a repository:
 
-1. Normalize source-specific rules into provider-neutral intent. Remove source-only mechanics from reusable standards and collaboration notes. If useful, keep reconstruction details in an optional integration guide, not as required behavior for other agents. Preserve provenance on rewritten notes.
+1. Normalize source-specific rules into provider-neutral intent. Strip or rewrite platform messaging calls, UI widgets, review cards, automatic review gates, and source-specific task trackers. Keep the durable intent in reusable standards or collaboration notes. If useful, keep reconstruction details in an optional integration guide, not as required behavior for other agents. Preserve provenance on rewritten notes.
 2. Skip stale status snapshots, point-in-time figures that would mislead as current, and transient message or event identifiers. Keep a dated historical record only when it remains useful as history; extract a durable lesson from a stale snapshot only when the lesson stands on its own.
 3. Deduplicate repeated facts into one canonical note and retain provenance for every source. Do not silently choose between conflicting sources. If a conflict could change later work, hold it and ask the owner.
 4. Show the owner a dry-run plan in the task. Include source coverage and its limits, planned counts by destination, exclusions grouped by reason, conflicts needing a decision, and whether items would go to an approved private destination or be held. Do not repeat sensitive values. The report is a plan, not a completed import, and must not be saved as a repository file.
