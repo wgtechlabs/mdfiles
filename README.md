@@ -62,7 +62,7 @@ For example, a stable preference belongs in `profile/`, reusable subject knowled
 
 ## 🤝 Contributing
 
-Open an issue for substantial proposals, then send a focused pull request. Keep examples generic, update indexes and links, and follow the project's [contribution guidance](CONTRIBUTING.md).
+Open an issue for substantial proposals, then send a focused pull request. Keep examples generic, update indexes and links, and follow [CONTRIBUTING.md](CONTRIBUTING.md) for the template development workflow.
 
 ## 🐛 Issues & Support
 
