@@ -13,8 +13,9 @@ When the user provides an authorized Grok Bot memory export or access path, foll
 
 1. Confirm which agent or memory source the user means and locate the intended `mdfiles` repository.
 2. Read the destination `AGENTS.md`, relevant indexes, and privacy guidance before editing.
-3. Determine what source material is available: an agent-provided memory export, user profile or saved-memory view, knowledge files, user-authored instructions, or selected conversation history.
-4. If the agent's memory is not accessible to you, explain the limitation and ask the user to provide an export or selected content. A product name or account connection does not prove that you can read its private memory.
+3. Follow `AGENTS.md` to identify whether the destination is the canonical `wgtechlabs/mdfiles` template or a user's copy. Use its branch and pull request guidance for that repository and task.
+4. Determine what source material is available: an agent-provided memory export, user profile or saved-memory view, knowledge files, user-authored instructions, or selected conversation history.
+5. If the agent's memory is not accessible to you, explain the limitation and ask the user to provide an export or selected content.
 
 Never claim a complete migration when you only saw a subset. Record source limitations in the final summary.
 
