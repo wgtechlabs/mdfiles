@@ -20,8 +20,8 @@
 ## Root files
 
 - `README.md` introduces the repository and links to guides.
-- `AGENTS.md` routes an agent through the repository and describes safe use. Tool-specific files such as `CLAUDE.md` may link to it rather than duplicate it.
-- `CONTRIBUTING.md` explains how to propose changes to the public convention.
+- `AGENTS.md` routes an agent through the repository, describes safe use, and tells the agent whether the checkout is the canonical template or a user's copy. Tool-specific files such as `CLAUDE.md` may link to it rather than duplicate it.
+- `CONTRIBUTING.md` explains how to propose changes to the public convention and how to develop the canonical template.
 - The canonical repository's reusable materials are licensed under MIT in the root `LICENSE`. A user may choose a different license for their own repository; replace the root file if doing so.
 
 ## Directory model
